@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<!-- ==========================================================================
+     CHARAN BHATTARAI — PERSONAL WEBSITE
+     services.html  (Work-with-me / Services page)
+
+     Six numbered ways to work together, each with:
+     * a question-style headline (the problem you might have)
+     * a short benefit-driven description (key phrases in bold)
+     * a list of concrete deliverables
+     * a one-line summary and a "see related" link
+     …plus an inquiry form at the bottom (same Formspree setup as
+     contact.html — see DEPLOYMENT.md Part 10).
+
+     HOW TO EDIT: look for the [EDIT] comments. Colors/fonts live in
+     css/style.css (section 25 styles this page).
+     ========================================================================== -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- EDIT: page title + description -->
+  <title>Services — Work With Me — Charan Bhattarai</title>
+  <meta name="description" content="Six ways to work with environmental scientist Charan Bhattarai: satellite remote sensing &amp; GIS, air-quality monitoring, hydrochemistry studies, wildlife surveys, training &amp; community science, and custom research — plus a simple inquiry form.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Services — Work With Me — Charan Bhattarai">
+  <meta property="og:description" content="Pick a problem — I'll bring the methods. Six ways to work together, ending with data you can defend.">
+  <meta property="og:image" content="images/hero-himalaya.jpg">
+  <meta name="theme-color" content="#F6F2EA">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor-dot"></div>
+    <div class="cursor-label"></div>
+  </div>
+
+  <!-- ============================ NAVIGATION ============================ -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html">Charan <span>Bhattarai</span></a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="fieldwork.html">Fieldwork</a></li>
+        <li><a href="journal.html">Journal</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button">☾</button>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="menu-overlay" id="mobile-menu">
+    <ul>
+      <li><a href="index.html"><span class="idx">01</span> Home</a></li>
+      <li><a href="about.html"><span class="idx">02</span> About</a></li>
+      <li><a href="work.html"><span class="idx">03</span> Work</a></li>
+      <li><a href="services.html"><span class="idx">04</span> Services</a></li>
+      <li><a href="publications.html"><span class="idx">05</span> Publications</a></li>
+      <li><a href="fieldwork.html"><span class="idx">06</span> Fieldwork</a></li>
+      <li><a href="journal.html"><span class="idx">07</span> Journal</a></li>
+      <li><a href="contact.html"><span class="idx">08</span> Contact</a></li>
+    </ul>
+    <p class="menu-foot">cbhattarai54@gmail.com — Kirtipur, Kathmandu, Nepal</p>
+  </div>
+
+  <main id="main">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero container">
+      <p class="eyebrow reveal">Services</p>
+      <!-- EDIT: your big welcome headline -->
+      <h1 class="display hero-title split-words">Pick a problem. I'll bring the methods.</h1>
+      <p class="lede reveal" style="--d:.1s">
+        Six ways we can work together — each one ends with
+        <strong>data you can defend</strong> and a report a non-specialist can actually read.
+      </p>
+      <div class="hero-actions reveal" style="--d:.2s">
+        <a class="btn btn-accent" href="#inquiry">Start an inquiry</a>
+        <a class="btn btn-ghost" href="work.html">See the work first</a>
+      </div>
+    </section>
+
+    <!-- ========== WHO I WORK WITH (shown high on the page) ============== -->
+    <section class="section-tight container">
+      <p class="eyebrow reveal">Who I work with</p>
+      <!-- EDIT: your typical clients / partners -->
+      <ul class="chips reveal" style="--d:.1s">
+        <li>NGOs &amp; development projects</li>
+        <li>Research institutes &amp; universities</li>
+        <li>Local governments &amp; municipalities</li>
+        <li>Hydropower &amp; infrastructure teams</li>
+        <li>Community forestry &amp; farmer groups</li>
+        <li>Journalists &amp; science communicators</li>
+      </ul>
+    </section>
+
+    <!-- ================== 01–06 — THE SERVICES ========================== -->
+    <section class="section container">
+
+      <!-- ---------- Service 01 ---------- -->
+      <article class="service-row" id="service-01">
+        <div class="service-intro">
+          <span class="service-num reveal" aria-hidden="true">01</span>
+          <!-- EDIT: the name of this service -->
+          <p class="service-name reveal" style="--d:.08s">Satellite remote sensing &amp; GIS analysis</p>
+        </div>
+        <div class="service-body">
+          <h2 class="service-title reveal">Need to see change that's invisible from the ground?</h2>
+          <p class="reveal" style="--d:.08s">
+            Some problems only make sense from above. I process <strong>Sentinel-5P and other
+            satellite records</strong> to track air pollution, landslides and land-use change
+            over years, not days — then translate the pixels into
+            <strong>maps and numbers your team can act on.</strong>
+          </p>
+          <ul class="deliverables reveal" style="--d:.16s">
+            <li>Spatiotemporal satellite trend analysis</li>
+            <li>Landslide, hazard &amp; land-use mapping</li>
+            <li>QGIS / ArcGIS Pro workflows your team can re-run</li>
+            <li>Publication-ready maps &amp; figures</li>
+          </ul>
+          <p class="one-liner reveal" style="--d:.24s">Orbits are patient. So am I.</p>
+          <a class="text-link reveal" style="--d:.3s" href="work.html">See related work →</a>
+        </div>
+      </article>
+
+      <!-- ---------- Service 02 ---------- -->
+      <article class="service-row" id="service-02">
+        <div class="service-intro">
+          <span class="service-num reveal" aria-hidden="true">02</span>
+          <p class="service-name reveal" style="--d:.08s">Air quality monitoring &amp; assessment</p>
+        </div>
+        <div class="service-body">
+          <h2 class="service-title reveal">Worried about what your community is breathing?</h2>
+          <p class="reveal" style="--d:.08s">
+            You can't manage what you haven't measured. I design and deploy
+            <strong>low-cost IoT sensor networks</strong> for indoor and outdoor air,
+            run the laboratory analysis behind them, and report results in plain language —
+            <strong>numbers a school, a municipality or a household can act on.</strong>
+          </p>
+          <ul class="deliverables reveal" style="--d:.16s">
+            <li>Sensor-network design &amp; deployment (PM<sub>2.5</sub>, NOx/SOx)</li>
+            <li>Indoor &amp; outdoor campaign management</li>
+            <li>Gravimetric &amp; chemical laboratory analysis</li>
+            <li>Plain-language reports &amp; community briefings</li>
+          </ul>
+          <p class="one-liner reveal" style="--d:.24s">Clean air starts with honest numbers.</p>
+          <a class="text-link reveal" style="--d:.3s" href="work.html">See related work →</a>
+        </div>
+      </article>
+
+      <!-- ---------- Service 03 ---------- -->
+      <article class="service-row" id="service-03">
+        <div class="service-intro">
+          <span class="service-num reveal" aria-hidden="true">03</span>
+          <p class="service-name reveal" style="--d:.08s">Water &amp; hydrochemistry studies</p>
+        </div>
+        <div class="service-body">
+          <h2 class="service-title reveal">Need defensible numbers for a lake, river or wetland?</h2>
+          <p class="reveal" style="--d:.08s">
+            From a <strong>3,611-metre Himalayan Ramsar lake</strong> to the lowland wetlands
+            that feed half a million people, I design sampling campaigns that survive
+            peer review — and connect the chemistry to
+            <strong>the policy frameworks that fund protection.</strong>
+          </p>
+          <ul class="deliverables reveal" style="--d:.16s">
+            <li>Field sampling design &amp; expedition logistics</li>
+            <li>Hydrochemical analysis &amp; statistical interpretation</li>
+            <li>Water-quality baselines for Ramsar / SDG reporting</li>
+            <li>Stakeholder-ready visual summaries</li>
+          </ul>
+          <p class="one-liner reveal" style="--d:.24s">Good baselines outlive every project.</p>
+          <a class="text-link reveal" style="--d:.3s" href="publications.html">Read the papers →</a>
+        </div>
+      </article>
+
+      <!-- ---------- Service 04 ---------- -->
+      <article class="service-row" id="service-04">
+        <div class="service-intro">
+          <span class="service-num reveal" aria-hidden="true">04</span>
+          <p class="service-name reveal" style="--d:.08s">Wildlife &amp; biodiversity field surveys</p>
+        </div>
+        <div class="service-body">
+          <h2 class="service-title reveal">Looking for someone who'll walk twenty days for one species?</h2>
+          <p class="reveal" style="--d:.08s">
+            Occupancy surveys, camera traps and riverbank transects — done slowly,
+            honestly, and documented well enough to publish. Along the way I run
+            <strong>awareness programmes in local schools</strong>, because
+            <strong>conservation data only works when the community is on board.</strong>
+          </p>
+          <ul class="deliverables reveal" style="--d:.16s">
+            <li>Camera-trap &amp; sign-based occupancy surveys</li>
+            <li>First-record documentation &amp; species notes</li>
+            <li>Community &amp; school awareness programmes</li>
+            <li>Publishable field protocols</li>
+          </ul>
+          <p class="one-liner reveal" style="--d:.24s">The river tells you everything — if you walk it long enough.</p>
+          <a class="text-link reveal" style="--d:.3s" href="fieldwork.html">See the fieldwork →</a>
+        </div>
+      </article>
+
+      <!-- ---------- Service 05 ---------- -->
+      <article class="service-row" id="service-05">
+        <div class="service-intro">
+          <span class="service-num reveal" aria-hidden="true">05</span>
+          <p class="service-name reveal" style="--d:.08s">Training &amp; community science</p>
+        </div>
+        <div class="service-body">
+          <h2 class="service-title reveal">Want your team or students to collect data they can trust?</h2>
+          <p class="reveal" style="--d:.08s">
+            The best monitoring project is the one you can run without me. I run hands-on
+            workshops in <strong>QGIS, satellite data and KoboCollect surveys</strong> —
+            for NGOs, classrooms and municipalities — and leave behind
+            <strong>workflows, not dependencies.</strong>
+          </p>
+          <ul class="deliverables reveal" style="--d:.16s">
+            <li>QGIS &amp; remote-sensing workshops</li>
+            <li>KoboCollect digital survey setups</li>
+            <li>School &amp; community science sessions</li>
+            <li>Train-the-trainer programmes</li>
+          </ul>
+          <p class="one-liner reveal" style="--d:.24s">Skills stay. Reports collect dust.</p>
+          <a class="text-link reveal" style="--d:.3s" href="about.html">About how I work →</a>
+        </div>
+      </article>
+
+      <!-- ---------- Service 06 ---------- -->
+      <article class="service-row" id="service-06">
+        <div class="service-intro">
+          <span class="service-num reveal" aria-hidden="true">06</span>
+          <p class="service-name reveal" style="--d:.08s">Custom research &amp; consulting</p>
+        </div>
+        <div class="service-body">
+          <h2 class="service-title reveal">Something that doesn't fit a category? Good.</h2>
+          <p class="reveal" style="--d:.08s">
+            Rapid loss-and-damage assessments after floods, baseline monitoring for a
+            transmission line, a third-party review of someone's data — some of the most
+            useful work starts as <strong>a message that says "this is a bit unusual."</strong>
+            Tell me what's stumping you; <strong>I'll tell you honestly if I'm the right person.</strong>
+          </p>
+          <ul class="deliverables reveal" style="--d:.16s">
+            <li>Baseline environmental monitoring (incl. hydropower corridors)</li>
+            <li>Rapid assessments (loss &amp; damage, post-disaster)</li>
+            <li>Literature, data &amp; method reviews</li>
+            <li>Third-party technical review</li>
+          </ul>
+          <p class="one-liner reveal" style="--d:.24s">Strange briefs are my favourite briefs.</p>
+          <a class="text-link reveal" style="--d:.3s" href="#inquiry">Start an inquiry →</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ====================== INQUIRY FORM ============================== -->
+    <section class="section container contact-grid" id="inquiry">
+
+      <!-- -------- Left column: reassurance + direct routes -------- -->
+      <div class="contact-rows">
+        <div class="contact-row reveal">
+          <b>Prefer email?</b>
+          <p><a href="mailto:cbhattarai54@gmail.com">cbhattarai54@gmail.com</a><br>
+             <a href="mailto:charan.795505@cdes.tu.edu.np">charan.795505@cdes.tu.edu.np</a></p>
+        </div>
+        <div class="contact-row reveal" style="--d:.08s">
+          <b>Reply time</b>
+          <p>Within two working days — faster during field-season lulls.</p>
+        </div>
+        <div class="contact-row reveal" style="--d:.16s">
+          <b>Where I work</b>
+          <p>Kirtipur, Kathmandu — and field-ready anywhere in Nepal.</p>
+        </div>
+        <div class="contact-row reveal" style="--d:.24s">
+          <b>Not sure which service fits?</b>
+          <p>Send one sentence about your problem. If I'm not the right person,
+            I'll say so — and point you to someone who is.</p>
+        </div>
+      </div>
+
+      <!-- -------- Right column: the inquiry form --------
+           Same Formspree placeholder as contact.html.
+           Replace YOUR_FORM_ID once and paste it in both files
+           (DEPLOYMENT.md Part 10 walks you through it). -->
+      <form class="reveal" style="--d:.15s"
+            action="https://formspree.io/f/YOUR_FORM_ID"
+            method="POST">
+        <div class="form-field">
+          <label for="name">Your name *</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email *</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="org">Organization / institution</label>
+          <input id="org" name="organization" type="text" autocomplete="organization">
+        </div>
+        <div class="form-field">
+          <label for="goal">What are you trying to build or learn? *</label>
+          <textarea id="goal" name="project_goal" required
+            placeholder="A few sentences about your site, question or dataset is plenty…"></textarea>
+        </div>
+        <div class="form-field">
+          <label for="timeline">Timeline</label>
+          <select id="timeline" name="timeline">
+            <option>As soon as possible</option>
+            <option>Within 3 months</option>
+            <option>3–6 months from now</option>
+            <option>Flexible / planning ahead</option>
+            <option>Just exploring for now</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="budget">Budget range (optional — it saves a round of emails)</label>
+          <select id="budget" name="budget">
+            <option>Under USD 500</option>
+            <option>USD 500 – 2,000</option>
+            <option>USD 2,000 – 5,000</option>
+            <option>USD 5,000 +</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+
+        <!-- Honeypot: invisible to people; spam bots often fill it and are
+             then rejected. Leave it exactly as it is. -->
+        <div class="hp-field" aria-hidden="true">
+          <label>Leave this field empty
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+          </label>
+        </div>
+
+        <button class="btn btn-accent" type="submit">Send inquiry</button>
+        <p class="form-note">
+          * Required fields. Every inquiry gets a written reply with a scope and
+          estimate before anything is agreed. Prefer email?
+          <a href="mailto:cbhattarai54@gmail.com" style="color:var(--accent-deep)">cbhattarai54@gmail.com</a>.
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-cta">Good science gets its <em>boots muddy.</em></p>
+      <div class="footer-grid">
+        <p>© <span data-year>2026</span> Charan Bhattarai · Kirtipur, Kathmandu, Nepal</p>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="fieldwork.html">Fieldwork</a></li>
+          <li><a href="journal.html">Journal</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <p>Built with plain HTML, CSS &amp; JavaScript — hosted on GitHub Pages.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- (No floating button here — the inquiry form is already on this page.) -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+  <script src="js/main.js?v=1" defer></script>
+</body>
+</html>
