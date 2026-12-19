@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<!-- ==========================================================================
+     CHARAN BHATTARAI — PERSONAL WEBSITE
+     contact.html  (Contact page)
+
+     THE CONTACT FORM: right now it points to a PLACEHOLDER Formspree address
+     (https://formspree.io/f/YOUR_FORM_ID). To receive real emails:
+     1. Create a free account at https://formspree.io
+     2. Make a form → copy your form ID
+     3. Replace YOUR_FORM_ID in the <form> tag below (DEPLOYMENT.md step 10
+        walks you through it).
+     ========================================================================== -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact — Charan Bhattarai</title>
+  <meta name="description" content="Get in touch with Charan Bhattarai for research collaborations, field partnerships, environmental monitoring work, teaching and speaking.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Charan Bhattarai">
+  <meta property="og:description" content="Collaborations, datasets, field partners, teaching — let's build something that matters.">
+  <meta property="og:image" content="images/hero-himalaya.jpg">
+  <meta name="theme-color" content="#F6F2EA">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=1">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor-dot"></div>
+    <div class="cursor-label"></div>
+  </div>
+
+  <!-- ============================ NAVIGATION ============================ -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html">Charan <span>Bhattarai</span></a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="fieldwork.html">Fieldwork</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button">☾</button>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="menu-overlay" id="mobile-menu">
+    <ul>
+      <li><a href="index.html"><span class="idx">01</span> Home</a></li>
+      <li><a href="about.html"><span class="idx">02</span> About</a></li>
+      <li><a href="publications.html"><span class="idx">03</span> Publications</a></li>
+      <li><a href="fieldwork.html"><span class="idx">04</span> Fieldwork</a></li>
+      <li><a href="contact.html"><span class="idx">05</span> Contact</a></li>
+    </ul>
+    <p class="menu-foot">cbhattarai54@gmail.com — Kirtipur, Kathmandu, Nepal</p>
+  </div>
+
+  <main id="main">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero container">
+      <p class="eyebrow reveal">Contact</p>
+      <h1 class="display hero-title split-words">Let's build something that matters.</h1>
+      <p class="lede reveal" style="--d:.1s">
+        Research collaborations, field partnerships, monitoring projects,
+        teaching or speaking — <strong>I read every message.</strong>
+      </p>
+    </section>
+
+    <!-- ==================== CONTACT DETAILS + FORM ====================== -->
+    <section class="section container contact-grid">
+
+      <!-- -------- Left column: direct details -------- -->
+      <div class="contact-rows">
+        <!-- EDIT: your email -->
+        <div class="contact-row reveal">
+          <b>Email</b>
+          <p><a href="mailto:cbhattarai54@gmail.com">cbhattarai54@gmail.com</a><br>
+             <a href="mailto:charan.795505@cdes.tu.edu.np">charan.795505@cdes.tu.edu.np</a></p>
+        </div>
+        <!-- EDIT: your phone -->
+        <div class="contact-row reveal" style="--d:.08s">
+          <b>Phone</b>
+          <p><a href="tel:+9779815911974">+977-9815911974</a></p>
+        </div>
+        <div class="contact-row reveal" style="--d:.16s">
+          <b>Based in</b>
+          <p>Kirtipur, Kathmandu 44600, Nepal — field-ready anywhere in the country.</p>
+        </div>
+        <div class="contact-row reveal" style="--d:.24s">
+          <b>Elsewhere</b>
+          <p>
+            <!-- EDIT: replace each "#" with your real profile link,
+                 e.g. https://www.linkedin.com/in/your-name — see DEPLOYMENT.md -->
+            <a href="#" target="_blank" rel="noopener">LinkedIn</a> ·
+            <a href="#" target="_blank" rel="noopener">Google Scholar</a> ·
+            <a href="#" target="_blank" rel="noopener">ORCID</a> ·
+            <a href="#" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </div>
+        <div class="contact-row reveal" style="--d:.32s">
+          <b>Currently</b>
+          <p>Open to collaborations, consulting and fieldwork — typically reply
+            within two working days.</p>
+        </div>
+      </div>
+
+      <!-- -------- Right column: the inquiry form -------- -->
+      <form class="reveal" style="--d:.15s"
+            action="https://formspree.io/f/YOUR_FORM_ID"
+            method="POST">
+        <!-- EDIT: form fields (add or remove as you like) -->
+        <div class="form-field">
+          <label for="name">Your name *</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email *</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="org">Organization / institution</label>
+          <input id="org" name="organization" type="text" autocomplete="organization">
+        </div>
+        <div class="form-field">
+          <label for="topic">What is this about?</label>
+          <select id="topic" name="topic">
+            <option>Research collaboration</option>
+            <option>Field partnership</option>
+            <option>Environmental monitoring / consulting</option>
+            <option>Teaching or speaking</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="message">Your message *</label>
+          <textarea id="message" name="message" required
+            placeholder="Tell me about your project, data or idea…"></textarea>
+        </div>
+
+        <!-- Honeypot: invisible to people; spam bots often fill it and are
+             then rejected. Leave it exactly as it is. -->
+        <div class="hp-field" aria-hidden="true">
+          <label>Leave this field empty
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+          </label>
+        </div>
+
+        <button class="btn btn-accent" type="submit">Send message</button>
+        <p class="form-note">
+          * Required fields. The form is validated in your browser before sending.
+          Prefer email? Write to
+          <a href="mailto:cbhattarai54@gmail.com" style="color:var(--accent-deep)">cbhattarai54@gmail.com</a>.
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-cta">Good science gets its <em>boots muddy.</em></p>
+      <div class="footer-grid">
+        <p>© <span data-year>2026</span> Charan Bhattarai · Kirtipur, Kathmandu, Nepal</p>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="fieldwork.html">Fieldwork</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <p>Built with plain HTML, CSS &amp; JavaScript — hosted on GitHub Pages.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- (No floating button here — you're already on the contact page.) -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+  <script src="js/main.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<!-- ==========================================================================
+     CHARAN BHATTARAI — PERSONAL WEBSITE
+     about.html  (About page)
+     Edit the [EDIT] spots. Colors/fonts live in css/style.css.
+     ========================================================================== -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- EDIT: page title + description -->
+  <title>About — Charan Bhattarai, Environmental Scientist</title>
+  <meta name="description" content="Who is Charan Bhattarai? An M.Sc. environmental scientist from Tribhuvan University working across satellite remote sensing, GIS, air quality, hydrochemistry and wildlife field research in Nepal.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About Charan Bhattarai">
+  <meta property="og:description" content="From classroom benches in Jhapa to 3,611-metre lakes in Dolpa — the human behind the data.">
+  <meta property="og:image" content="images/hero-himalaya.jpg">
+  <meta name="theme-color" content="#F6F2EA">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=1">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor-dot"></div>
+    <div class="cursor-label"></div>
+  </div>
+
+  <!-- ============================ NAVIGATION ============================ -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html">Charan <span>Bhattarai</span></a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="fieldwork.html">Fieldwork</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button">☾</button>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="menu-overlay" id="mobile-menu">
+    <ul>
+      <li><a href="index.html"><span class="idx">01</span> Home</a></li>
+      <li><a href="about.html"><span class="idx">02</span> About</a></li>
+      <li><a href="publications.html"><span class="idx">03</span> Publications</a></li>
+      <li><a href="fieldwork.html"><span class="idx">04</span> Fieldwork</a></li>
+      <li><a href="contact.html"><span class="idx">05</span> Contact</a></li>
+    </ul>
+    <p class="menu-foot">cbhattarai54@gmail.com — Kirtipur, Kathmandu, Nepal</p>
+  </div>
+
+  <main id="main">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero container">
+      <p class="eyebrow reveal">About me</p>
+      <h1 class="display hero-title split-words">From classroom benches to 3,600-metre lakes.</h1>
+      <p class="lede reveal" style="--d:.1s">
+        I'm an environmental scientist from Nepal who believes the best research
+        happens with <strong>both hands dirty and both eyes on the data.</strong>
+      </p>
+    </section>
+
+    <!-- ============================== BIO =============================== -->
+    <section class="section container">
+      <div class="split">
+        <div>
+          <!-- EDIT: your story, in three short paragraphs -->
+          <h2 class="reveal">The short version of my story</h2>
+          <p class="reveal" style="--d:.1s; margin-top:1.2rem">
+            I grew up in Jhapa, in Nepal's eastern plains, where a community forest
+            survey on invasive plants first showed me how much a field notebook can
+            teach. That curiosity carried me through a B.Sc. at Mechi Multiple Campus
+            and an M.Sc. in Environmental Science at Tribhuvan University, where my
+            thesis deployed <strong>low-cost IoT air sensors across three geological
+            settings of Bagmati Province.</strong>
+          </p>
+          <p class="reveal" style="--d:.2s; margin-top:1rem">
+            Since then, my work has ranged wide: a first-author satellite study of
+            NO₂ pollution over Kathmandu Valley, hydrochemistry of a Himalayan Ramsar
+            lake at 3,611 m, a 20-day riverine otter survey in the far west, landslide
+            mapping across two districts, and environmental monitoring for hydropower
+            infrastructure.
+          </p>
+          <p class="reveal" style="--d:.3s; margin-top:1rem">
+            What ties it together is a simple commitment: research that is
+            <strong>rigorous, reproducible and useful</strong> — to the villages I
+            survey, the scientists I collaborate with, and the policymakers who read
+            the reports. I care that methods are transparent, data is FAIR, and
+            findings actually reach the communities that hosted them.
+          </p>
+        </div>
+
+        <!-- EDIT: a photo of you at work (swap the src) -->
+        <figure class="full-bleed reveal-img" style="margin-top:0">
+          <img src="images/gallery-transect.jpg"
+               alt="Field researcher walking along a rocky Himalayan riverbank with field kit"
+               loading="lazy">
+          <figcaption>Fieldwork is where the hypotheses meet reality.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ====================== RESEARCH INTERESTS ======================== -->
+    <section class="section-tight container">
+      <header class="section-head">
+        <span class="section-num" aria-hidden="true">01</span>
+        <div>
+          <h2 class="reveal">What keeps me curious</h2>
+        </div>
+      </header>
+      <!-- EDIT: add or remove interest chips -->
+      <ul class="chips reveal">
+        <li>Satellite remote sensing for environmental monitoring</li>
+        <li>Air quality &amp; atmospheric pollution</li>
+        <li>Hydrochemistry of mountain waters</li>
+        <li>Climate change impacts &amp; adaptation</li>
+        <li>High-altitude &amp; Himalayan ecosystems</li>
+        <li>Biodiversity &amp; wildlife monitoring</li>
+        <li>Geospatial modelling of land–atmosphere interactions</li>
+        <li>FAIR &amp; reproducible data workflows</li>
+      </ul>
+    </section>
+
+    <!-- =========================== EDUCATION ============================ -->
+    <section class="section-tight container">
+      <header class="section-head">
+        <span class="section-num" aria-hidden="true">02</span>
+        <div>
+          <h2 class="reveal">Where I studied</h2>
+        </div>
+      </header>
+
+      <div class="grid-3">
+        <!-- EDIT: your degrees -->
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">🎓</div>
+          <h3>M.Sc. Environmental Science</h3>
+          <p><strong>Central Department of Environmental Science, Tribhuvan University</strong> — 2023–2025.
+            Thesis: Impact of Household Cooking Practices on Indoor Air Quality in Bagmati Province,
+            with IoT sensors across three geological settings.</p>
+        </article>
+        <article class="card reveal" style="--d:.1s">
+          <div class="card-icon" aria-hidden="true">🎓</div>
+          <h3>B.Sc. Environmental Science</h3>
+          <p><strong>Mechi Multiple Campus, Tribhuvan University</strong> — 2016–2020.
+            Thesis: Composition of invasive alien plant species in Irautar Community Forest, Ilam.</p>
+        </article>
+        <article class="card reveal" style="--d:.2s">
+          <div class="card-icon" aria-hidden="true">🏔</div>
+          <h3>Languages</h3>
+          <p><strong>Nepali</strong> (native), <strong>English</strong> (fluent),
+            <strong>Hindi</strong> (conversational) — I survey comfortably in villages
+            and publish comfortably in journals.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================= SKILLS ============================= -->
+    <section class="section-tight container">
+      <header class="section-head">
+        <span class="section-num" aria-hidden="true">03</span>
+        <div>
+          <h2 class="reveal">The toolkit</h2>
+        </div>
+      </header>
+
+      <div class="grid-3">
+        <!-- EDIT: skill group 1 -->
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">🗺</div>
+          <h3>Remote sensing &amp; GIS</h3>
+          <p>Satellite data processing (TROPOMI / Sentinel family), image classification
+            and time-series analysis, spatial analysis and mapping in
+            <strong>QGIS, ArcGIS Pro &amp; ArcGIS Online</strong>, KoboCollect digital surveys.</p>
+        </article>
+        <!-- EDIT: skill group 2 -->
+        <article class="card reveal" style="--d:.08s">
+          <div class="card-icon" aria-hidden="true">💻</div>
+          <h3>Programming &amp; data</h3>
+          <p><strong>R</strong> for statistical and spatial analysis, working
+            <strong>Python</strong>, reproducible workflows, FAIR data documentation,
+            AWS &amp; Google Cloud fundamentals.</p>
+        </article>
+        <!-- EDIT: skill group 3 -->
+        <article class="card reveal" style="--d:.16s">
+          <div class="card-icon" aria-hidden="true">⚗</div>
+          <h3>Laboratory analysis</h3>
+          <p>Carbon determination in plants, biochar and soils; <strong>NPK analysis</strong>
+            of soil, water and biochar; NOx/SOx analysis; PM<sub>2.5</sub> filter-based
+            gravimetric and chemical analysis.</p>
+        </article>
+        <!-- EDIT: skill group 4 -->
+        <article class="card reveal" style="--d:.24s">
+          <div class="card-icon" aria-hidden="true">🛠</div>
+          <h3>Field methods</h3>
+          <p>Low-cost IoT air-quality sensor deployment, mid/high-volume air samplers,
+            water-quality probes, <strong>camera trapping</strong>, wildlife sign surveys,
+            ecological plots, landslide mapping.</p>
+        </article>
+        <!-- EDIT: skill group 5 -->
+        <article class="card reveal" style="--d:.32s">
+          <div class="card-icon" aria-hidden="true">📊</div>
+          <h3>Climate &amp; carbon accounting</h3>
+          <p>Trained in <strong>GHG inventory</strong> and climate transparency frameworks
+            aligned with the UNFCCC Enhanced Transparency Framework (FAO), plus
+            nature-based solutions (UNDP) and net-zero fundamentals (UNU-IAS).</p>
+        </article>
+        <!-- EDIT: skill group 6 -->
+        <article class="card reveal" style="--d:.4s">
+          <div class="card-icon" aria-hidden="true">🤝</div>
+          <h3>Communication</h3>
+          <p>Two years of classroom science teaching, school and community
+            awareness campaigns, technical report writing — explaining science
+            <strong>without the jargon.</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE TIMELINE ======================== -->
+    <section class="section-tight container">
+      <header class="section-head">
+        <span class="section-num" aria-hidden="true">04</span>
+        <div>
+          <h2 class="reveal">Where I've worked</h2>
+          <p class="reveal" style="--d:.1s">A reverse-chronological path — the full CV is available on request.</p>
+        </div>
+      </header>
+
+      <!-- EDIT: timeline entries (copy an <li> block to add one) -->
+      <ul class="timeline">
+        <li class="reveal">
+          <span class="t-when">Apr–Jun 2026 · Kanpur, India / Nepal</span>
+          <h3>Survey Engineer (Internship) — AirShed Planning Professionals</h3>
+          <p>Air-quality management fieldwork, data collection and technical reporting.</p>
+        </li>
+        <li class="reveal">
+          <span class="t-when">Jan 2026 · Bhojpur, Nepal</span>
+          <h3>Environmental Monitoring Officer — Shyam Khola Hydropower TL Project</h3>
+          <p>Baseline environmental monitoring along a hydropower transmission-line corridor.</p>
+        </li>
+        <li class="reveal">
+          <span class="t-when">2025 · Tokyo &amp; Hakuba, Japan</span>
+          <h3>International Delegate — JENESYS SAARC Programme</h3>
+          <p>Studied Japan's earthquake-resilience engineering, early-warning systems and sustainability practice.</p>
+        </li>
+        <li class="reveal">
+          <span class="t-when">2024–2025 · Kathmandu, Nepal</span>
+          <h3>Research Assistant — Smoke-Free Homes Nepal, CDES TU</h3>
+          <p>IoT particulate sensors and air samplers across three geological settings of Bagmati Province.</p>
+        </li>
+        <li class="reveal">
+          <span class="t-when">2023 · Melamchi, Nepal</span>
+          <h3>Research Assistant — Loss &amp; Damage Assessment, Melamchi Flood</h3>
+          <p>KoboCollect household surveys and technical reporting in post-disaster communities.</p>
+        </li>
+        <li class="reveal">
+          <span class="t-when">2021–2023 · Jhapa, Nepal</span>
+          <h3>Secondary Level Science Teacher — Anshu Academy</h3>
+          <p>Two years teaching science and mentoring students in environmental topics.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ======================= AWARDS & TRAINING ======================== -->
+    <section class="section-tight container">
+      <header class="section-head">
+        <span class="section-num" aria-hidden="true">05</span>
+        <div>
+          <h2 class="reveal">Grants, awards &amp; training</h2>
+        </div>
+      </header>
+
+      <div class="grid-3">
+        <!-- EDIT: awards column -->
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">🏅</div>
+          <h3>Awards &amp; grants</h3>
+          <ul class="deliverables">
+            <li>KCRE-CAS Excellent Student Grant, Tribhuvan University (2024–25)</li>
+            <li>Master's Thesis Grant, University of Eastern Finland (2024–25)</li>
+            <li>International Delegate, JENESYS SAARC Programme (2025)</li>
+          </ul>
+        </article>
+        <!-- EDIT: certifications column -->
+        <article class="card reveal" style="--d:.1s">
+          <div class="card-icon" aria-hidden="true">📡</div>
+          <h3>Remote sensing &amp; GIS training</h3>
+          <ul class="deliverables">
+            <li>NASA ARSET — Fundamentals of Remote Sensing</li>
+            <li>Esri MOOCs — ArcGIS Imagery, GIS for Climate Action, Spatial Analysis</li>
+            <li>Six Esri web courses, from ArcGIS Pro basics to data management</li>
+          </ul>
+        </article>
+        <!-- EDIT: data/AI column -->
+        <article class="card reveal" style="--d:.2s">
+          <div class="card-icon" aria-hidden="true">🧠</div>
+          <h3>Data science &amp; AI</h3>
+          <ul class="deliverables">
+            <li>IBM SkillsBuild — AI literacy &amp; project management</li>
+            <li>AWS AI Practitioner exam preparation</li>
+            <li>Google Cloud — Introduction to Generative AI</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================== CLOSING CTA =========================== -->
+    <section class="section container">
+      <div class="section-head">
+        <span class="section-num" aria-hidden="true">06</span>
+        <div>
+          <h2 class="reveal">Like the way I work?</h2>
+          <p class="reveal" style="--d:.1s">
+            The publications, the map of study sites and the field gallery tell the
+            rest of the story — or just ask me directly.
+          </p>
+          <div class="hero-actions reveal" style="--d:.2s">
+            <a class="btn btn-accent" href="publications.html">See publications</a>
+            <a class="btn btn-ghost" href="contact.html">Contact me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-cta">Good science gets its <em>boots muddy.</em></p>
+      <div class="footer-grid">
+        <p>© <span data-year>2026</span> Charan Bhattarai · Kirtipur, Kathmandu, Nepal</p>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="fieldwork.html">Fieldwork</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <p>Built with plain HTML, CSS &amp; JavaScript — hosted on GitHub Pages.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="floating-cta" href="contact.html">Work with me</a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+  <script src="js/main.js?v=1" defer></script>
+</body>
+</html>

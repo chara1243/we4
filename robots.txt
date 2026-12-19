@@ -1,0 +1,7 @@
+# robots.txt — tells search engines they may index the whole site.
+# (After deploying, replace USERNAME below with your GitHub username,
+#  then keep this file as-is. Sitemaps help Google index your pages.)
+User-agent: *
+Allow: /
+
+Sitemap: https://USERNAME.github.io/sitemap.xml
