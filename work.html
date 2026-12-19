@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<!-- ==========================================================================
+     CHARAN BHATTARAI — PERSONAL WEBSITE
+     work.html  (Selected work / project portfolio)
+
+     Six project case-study cards. Each card has:
+     * an image (3:2) with a slow zoom on hover
+     * a meta line (years · field · place)
+     * a short teaser
+     * an expandable "Project summary" (click to open)
+     * a link to the paper, the data or the related page
+
+     HOW TO ADD A PROJECT:
+     1. Put your image in images/ (see DEPLOYMENT.md Part 7).
+     2. Copy one whole <article class="work-card"> … </article> block,
+        paste it, and change the image, meta, title, teaser, summary
+        and link.
+     ========================================================================== -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- EDIT: page title + description -->
+  <title>Selected Work — Charan Bhattarai</title>
+  <meta name="description" content="Project case studies by Charan Bhattarai: TROPOMI satellite air-quality analysis over Kathmandu, hydrochemistry of Himalayan lakes and wetlands, a 20-day otter survey, IoT air sensors, landslide mapping and more.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Selected Work — Charan Bhattarai">
+  <meta property="og:description" content="Proof, not promises — six projects from satellite orbits to riverbanks, each linked to the paper behind it.">
+  <meta property="og:image" content="images/hero-himalaya.jpg">
+  <meta name="theme-color" content="#F6F2EA">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor-dot"></div>
+    <div class="cursor-label"></div>
+  </div>
+
+  <!-- ============================ NAVIGATION ============================ -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html">Charan <span>Bhattarai</span></a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="fieldwork.html">Fieldwork</a></li>
+        <li><a href="journal.html">Journal</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button">☾</button>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="menu-overlay" id="mobile-menu">
+    <ul>
+      <li><a href="index.html"><span class="idx">01</span> Home</a></li>
+      <li><a href="about.html"><span class="idx">02</span> About</a></li>
+      <li><a href="work.html"><span class="idx">03</span> Work</a></li>
+      <li><a href="services.html"><span class="idx">04</span> Services</a></li>
+      <li><a href="publications.html"><span class="idx">05</span> Publications</a></li>
+      <li><a href="fieldwork.html"><span class="idx">06</span> Fieldwork</a></li>
+      <li><a href="journal.html"><span class="idx">07</span> Journal</a></li>
+      <li><a href="contact.html"><span class="idx">08</span> Contact</a></li>
+    </ul>
+    <p class="menu-foot">cbhattarai54@gmail.com — Kirtipur, Kathmandu, Nepal</p>
+  </div>
+
+  <main id="main">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero container">
+      <p class="eyebrow reveal">Selected work</p>
+      <!-- EDIT: your big welcome headline -->
+      <h1 class="display hero-title split-words">Proof, not promises.</h1>
+      <p class="lede reveal" style="--d:.1s">
+        Six projects that show how I work — from satellite orbits to riverbanks.
+        Each card expands into a short project summary, and each links to the
+        <strong>paper or data behind it.</strong>
+      </p>
+    </section>
+
+    <!-- ====================== PROJECT CARDS ============================= -->
+    <section class="section container">
+      <div class="work-grid">
+
+        <!-- ---------- Project 1 ---------- -->
+        <article class="work-card reveal">
+          <div class="thumb reveal-img">
+            <img src="images/gallery-kathmandu.jpg"
+                 alt="Kathmandu city under a layer of evening smog"
+                 loading="lazy">
+          </div>
+          <div class="body">
+            <p class="work-meta">2024–2026 · Remote sensing · Kathmandu Valley</p>
+            <h3>Reading a city's air from 700 km up</h3>
+            <p>Multi-year TROPOMI satellite data, processed into pollution maps for a Himalayan capital.</p>
+            <details class="pub-abstract">
+              <summary data-cursor="Read">Project summary</summary>
+              <p>Kathmandu's air pollution is famous; its ground monitoring network is not.
+                 This study processed multi-year tropospheric NO<sub>2</sub> observations from
+                 the TROPOMI instrument on Sentinel-5P and built a spatiotemporal picture of
+                 where and when the valley's pollution actually concentrates.</p>
+              <p>The analysis identified persistent hotspots and strong seasonal cycles —
+                 evidence that free satellite data can steer air-quality management in
+                 fast-growing Himalayan cities.</p>
+              <ul class="deliverables">
+                <li>First-author paper, Journal of Environment Sciences</li>
+                <li>Trend &amp; hotspot maps for air-quality planners</li>
+              </ul>
+            </details>
+            <a class="text-link" href="https://doi.org/10.3126/jesv12i1.96872" target="_blank" rel="noopener" data-cursor="Read">Read the paper ↗</a>
+          </div>
+        </article>
+
+        <!-- ---------- Project 2 ---------- -->
+        <article class="work-card reveal" style="--d:.08s">
+          <div class="thumb reveal-img">
+            <img src="images/gallery-phoksundo.jpg"
+                 alt="Turquoise alpine lake surrounded by steep cliffs in Dolpa"
+                 loading="lazy">
+          </div>
+          <div class="body">
+            <p class="work-meta">2025 · Hydrochemistry · Dolpa — 3,611 m</p>
+            <h3>A baseline for one of the Himalaya's deepest lakes</h3>
+            <p>Expedition sampling, laboratory analysis and statistics for Phoksundo, a Ramsar lake in the Higher Himalaya.</p>
+            <details class="pub-abstract">
+              <summary data-cursor="Read">Project summary</summary>
+              <p>Phoksundo Lake sits at 3,611 metres in Dolpa — deep, striking and relatively
+                 undisturbed. Field samples collected during a high-altitude expedition were
+                 analysed for hydrochemical composition and statistically interpreted to
+                 characterise the lake's water quality.</p>
+              <p>The result is a published baseline for one of the Himalaya's cleanest
+                 alpine waters — a reference point as climate change accelerates across
+                 the region.</p>
+              <ul class="deliverables">
+                <li>Co-authored publication, JIST 30(1)</li>
+                <li>Hydrochemical baseline at 3,611 m</li>
+              </ul>
+            </details>
+            <a class="text-link" href="https://doi.org/10.3126/jist.v30i1.74294" target="_blank" rel="noopener" data-cursor="Read">Read the paper ↗</a>
+          </div>
+        </article>
+
+        <!-- ---------- Project 3 ---------- -->
+        <article class="work-card reveal" style="--d:.16s">
+          <div class="thumb reveal-img">
+            <img src="images/gallery-transect.jpg"
+                 alt="Researcher with a backpack walking a riverbank transect"
+                 loading="lazy">
+          </div>
+          <div class="body">
+            <p class="work-meta">2025 · Hydrochemistry · Lowland Nepal</p>
+            <h3>Wetlands, weighed against the SDGs</h3>
+            <p>Water quality of lowland Ramsar wetlands, connected to the global goals that fund their protection.</p>
+            <details class="pub-abstract">
+              <summary data-cursor="Read">Project summary</summary>
+              <p>Lowland Ramsar wetlands are among Nepal's most valuable — and most pressured —
+                 freshwater ecosystems. This project evaluated their water quality through
+                 hydrochemical analysis and translated the findings into the language of the
+                 Sustainable Development Goals.</p>
+              <p>The study shows how hydrochemistry can act as a shared language between
+                 wetland science and the policy frameworks that fund and protect these sites.</p>
+              <ul class="deliverables">
+                <li>Publication, Physics and Chemistry of the Earth</li>
+                <li>SDG-nexus reporting framework for wetland managers</li>
+              </ul>
+            </details>
+            <a class="text-link" href="https://doi.org/10.1016/j.pce.2025.104097" target="_blank" rel="noopener" data-cursor="Read">Read the paper ↗</a>
+          </div>
+        </article>
+
+        <!-- ---------- Project 4 ---------- -->
+        <article class="work-card reveal" style="--d:.08s">
+          <div class="thumb reveal-img">
+            <img src="images/gallery-otter-river.jpg"
+                 alt="Rocky river corridor with a camera trap strapped to a boulder"
+                 loading="lazy">
+          </div>
+          <div class="body">
+            <p class="work-meta">2024 · Wildlife survey · Darchula — 20 days</p>
+            <h3>Twenty days on foot for one species</h3>
+            <p>Riverine otter occupancy survey with camera traps — plus the first records of the Endangered Ibisbill on the same river.</p>
+            <details class="pub-abstract">
+              <summary data-cursor="Read">Project summary</summary>
+              <p>The design was simple and the execution wasn't: walk the Chameliya River for
+                 twenty days, deploy camera traps, record every field sign, repeat. The survey
+                 produced an occupancy dataset for riverine otters along the full corridor.</p>
+              <p>Bonus along the way: the first sighting records of the nationally Endangered
+                 Ibisbill in the Chameliya River — published as a short note — and school
+                 awareness sessions across the catchment.</p>
+              <ul class="deliverables">
+                <li>Occupancy survey design &amp; full field protocol</li>
+                <li>First Ibisbill records, published in NJES</li>
+                <li>Community &amp; school awareness programme</li>
+              </ul>
+            </details>
+            <a class="text-link" href="https://doi.org/10.3126/njes.v14i1.87172" target="_blank" rel="noopener" data-cursor="Read">Related publication ↗</a>
+          </div>
+        </article>
+
+        <!-- ---------- Project 5 ---------- -->
+        <article class="work-card reveal" style="--d:.16s">
+          <div class="thumb reveal-img">
+            <img src="images/gallery-air-sensor.jpg"
+                 alt="Small white air quality sensor mounted on a kitchen wall"
+                 loading="lazy">
+          </div>
+          <div class="body">
+            <p class="work-meta">2024–2025 · Air quality · Bagmati Province</p>
+            <h3>Sensors in village kitchens</h3>
+            <p>Smoke-Free Homes Nepal: low-cost IoT particulate sensors deployed across three geological settings.</p>
+            <details class="pub-abstract">
+              <summary data-cursor="Read">Project summary</summary>
+              <p>Most studies of household air pollution sample a handful of convenient homes.
+                 This project, run as research assistant with the Central Department of
+                 Environmental Science (TU), deployed IoT particulate sensors and air samplers
+                 across households in mountain, hill and plain settings of Bagmati Province.</p>
+              <p>The work became an M.Sc. thesis — supported by a University of Eastern
+                 Finland grant — with NOx/SOx and gravimetric analysis back in Kathmandu.</p>
+              <ul class="deliverables">
+                <li>Indoor PM<sub>2.5</sub> sensor network across 3 settings</li>
+                <li>M.Sc. thesis + thesis grant (UEF)</li>
+                <li>NOx/SOx &amp; gravimetric laboratory analysis</li>
+              </ul>
+            </details>
+            <a class="text-link" href="about.html" data-cursor="Read">About the project →</a>
+          </div>
+        </article>
+
+        <!-- ---------- Project 6 ---------- -->
+        <article class="work-card reveal" style="--d:.24s">
+          <div class="thumb reveal-img">
+            <img src="images/gallery-landslide.jpg"
+                 alt="Terraced hillside with a fresh landslide scar"
+                 loading="lazy">
+          </div>
+          <div class="body">
+            <p class="work-meta">2024 · GIS &amp; hazards · Bajhang &amp; Bajura</p>
+            <h3>Mapping what the monsoon moved</h3>
+            <p>District-wide landslide mapping and a hazard inventory for two far-western districts.</p>
+            <details class="pub-abstract">
+              <summary data-cursor="Read">Project summary</summary>
+              <p>After every monsoon, the question repeats: where did it slide, and where will
+                 it slide next? This project built a district-wide landslide inventory for
+                 Bajhang and Bajura from imagery and field verification, then organised it
+                 into a hazard map planners can actually open.</p>
+              <p>The whole workflow lives in QGIS — meaning the districts can update it
+                 themselves next year, no consultant required.</p>
+              <ul class="deliverables">
+                <li>District landslide inventory maps</li>
+                <li>Re-runnable QGIS mapping workflow</li>
+                <li>Hazard briefing for local planners</li>
+              </ul>
+            </details>
+            <a class="text-link" href="fieldwork.html" data-cursor="Read">See the map context →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================== CLOSING CTA =========================== -->
+    <section class="section container">
+      <div class="section-head">
+        <span class="section-num" aria-hidden="true">→</span>
+        <div>
+          <h2 class="reveal">Your project could be next.</h2>
+          <p class="reveal" style="--d:.1s">
+            Most of these started as a single email. Bring the problem —
+            I'll bring the methods.
+          </p>
+          <div class="hero-actions reveal" style="--d:.2s">
+            <a class="btn btn-accent" href="services.html#inquiry">Start an inquiry</a>
+            <a class="btn btn-ghost" href="fieldwork.html">See the fieldwork</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-cta">Good science gets its <em>boots muddy.</em></p>
+      <div class="footer-grid">
+        <p>© <span data-year>2026</span> Charan Bhattarai · Kirtipur, Kathmandu, Nepal</p>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="fieldwork.html">Fieldwork</a></li>
+          <li><a href="journal.html">Journal</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <p>Built with plain HTML, CSS &amp; JavaScript — hosted on GitHub Pages.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="floating-cta" href="services.html#inquiry">Work with me</a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+  <script src="js/main.js?v=1" defer></script>
+</body>
+</html>
